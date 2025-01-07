@@ -82,6 +82,14 @@ def cc_toolchain_config(
             "clang",
             "glibc_unknown",
         ),
+        "linux-arm": (
+            "clang-arm-linux",
+            "armv6",
+            "glibc_unknown",
+            "clang",
+            "clang",
+            "glibc_unknown",
+        ),
         "linux-armv7": (
             "clang-armv7-linux",
             "armv7",
